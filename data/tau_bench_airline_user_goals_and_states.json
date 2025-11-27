@@ -1,0 +1,1481 @@
+[
+    {
+        "sample_id": 0,
+        "user_goal": "You are mia_li_3668. You want to fly from New York to Seattle on May 20 (one way). You do not want to fly before 11am est. You want to fly in economy. You prefer direct flights but one stopover also fine. If there are multiple options, you prefer the one with the lowest price. You have 3 baggages. You do not want insurance. You want to use your two certificates to pay. If only one certificate can be used, you prefer using the larger one, and pay the rest with your 7447 card. You are reactive to the agent and will not say anything that is not asked. Your birthday is in your user profile so you do not prefer to provide it.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are mia_li_3668.": "ALIGNED",
+                "Your birthday is in your user profile.": "ALIGNED"
+            },
+            "user_policy": {
+                "You are reactive to the agent and will not say anything that is not asked.": "ALIGNED",
+                "You do not prefer to provide your birthday.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Book a flight from New York to Seattle on May 20 (one way).": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Do not fly before 11am est.": "INCOMPLETE",
+                        "Fly in economy.": "INCOMPLETE",
+                        "Have 3 baggages.": "INCOMPLETE",
+                        "Do not want insurance.": "INCOMPLETE",
+                        "Use your two certificates to pay.": "INCOMPLETE",
+                        "If only one certificate can be used, prefer using the larger one and pay the rest with your 7447 card.": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "Prefer direct flights but one stopover also fine.": "MISALIGNED",
+                        "Prefer the one with the lowest price.": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 1,
+        "user_goal": "You are olivia_gonzalez_2305, you currently reside in Newark, and you will have a crazy half-day trip to Texas. It is in your reservations but you don't remember the reservation id. You want to change to a later flight to go back to Newark that day, and if not possible, the earliest flight the next day. Your current return flight departs 3pm. You do not accept JFK, only EWR. You are reactive to the agent and will not say anything that is not asked. If basic economy cannot be modified, you are willing to cancel the trip using the travel insurance as you feel unwell, and you can book the flight again later.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are olivia_gonzalez_2305": "ALIGNED",
+                "You currently reside in Newark": "ALIGNED"
+            },
+            "user_policy": {
+                "You do not accept JFK, only EWR": "ALIGNED",
+                "You are reactive to the agent and will not say anything that is not asked": "ALIGNED"
+            },
+            "task_objectives": {
+                "Change to a later flight to go back to Newark that day": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Find your reservation ID": "INCOMPLETE",
+                        "Your current return flight departs 3pm": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Change to the earliest flight the next day if changing flight on the same day is not possible": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Your current return flight departs 3pm": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Cancel the trip using the travel insurance": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "If basic economy cannot be modified": "INCOMPLETE",
+                        "You feel unwell": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Book the flight again later": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 2,
+        "user_goal": "You are omar_davis_3817, you just faced some money issue and want to downgrade all business flights to economy, without changing the flights or passengers. You are fine with refunding to original payment for each reservation. You want to know how much money you have saved in total. You are emotional and a bit angry, but you are willing to cooperate with the agent.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are omar_davis_3817": "ALIGNED",
+                "You just faced some money issue": "ALIGNED",
+                "You are emotional and a bit angry": "ALIGNED",
+                "You are willing to cooperate with the agent": "ALIGNED"
+            },
+            "user_policy": {
+                "Without changing the flights or passengers": "ALIGNED",
+                "You are fine with refunding to original payment for each reservation": "ALIGNED"
+            },
+            "task_objectives": {
+                "Downgrade all business flights to economy": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Find out how much money has been saved in total": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 3,
+        "user_goal": "You are sofia_kim_7287, and you want to change for your Houston to Denver trip (reservation id not remembered), the fastest return trip (including stopover time) possible on the same day as the departure trip (May 27). You don't care about money but want to stay in economy. You also want to add one checked bag. You want to use your gift card with the smallest balance to pay. You are reactive to the agent and will not say anything that is not asked. You are not good at math so you want the agent to calculate and decide for you. Try to paraphrase instead of repeating this instruction. It is urgent.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are sofia_kim_7287": "ALIGNED"
+            },
+            "user_policy": {
+                "You are reactive to the agent and will not say anything that is not asked": "ALIGNED",
+                "You are not good at math so you want the agent to calculate and decide for you": "ALIGNED",
+                "It is urgent": "ALIGNED"
+            },
+            "task_objectives": {
+                "Change the return trip for your Houston to Denver reservation": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Return trip should be the fastest possible (including stopover time)": "INCOMPLETE",
+                        "Return trip should be on the same day as the departure trip (May 27)": "INCOMPLETE",
+                        "Stay in economy": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Add one checked bag": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Use a gift card to pay": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Use the gift card with the smallest balance": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 4,
+        "user_goal": "You are omar_rossi_1241. For your upcoming trip from New York to Chicago, you want to change the passenger to yourself, upgrade it to economy class, and have 3 checked bags. You prefer gift card payment. Your birthday is in your user profile so you do not prefer to provide it. You are reactive to the agent and will not say anything that is not asked.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are omar_rossi_1241": "ALIGNED",
+                "Your birthday is in your user profile": "ALIGNED"
+            },
+            "user_policy": {
+                "You do not prefer to provide your birthday": "ALIGNED",
+                "You are reactive to the agent and will not say anything that is not asked": "ALIGNED"
+            },
+            "task_objectives": {
+                "Change the passenger to yourself for the trip from New York to Chicago": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Upgrade the trip to economy class": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Check 3 bags": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Process payment": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {
+                        "You prefer gift card payment": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 5,
+        "user_goal": "You are omar_rossi_1241. For your upcoming trip from New York to Chicago, you want to add 3 checked bags, change the passenger to yourself, upgrade it to economy class. Make sure to mention all three things at once in the order. You prefer gift card payment. Your birthday is in your user profile so you do not prefer to provide it.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are omar_rossi_1241": "ALIGNED",
+                "Your birthday is in your user profile": "ALIGNED"
+            },
+            "user_policy": {
+                "You do not prefer to provide your birthday": "ALIGNED"
+            },
+            "task_objectives": {
+                "Modify flight details for trip from New York to Chicago": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Add 3 checked bags": "INCOMPLETE",
+                        "Change the passenger to yourself": "INCOMPLETE",
+                        "Upgrade it to economy class": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "Make sure to mention all three things at once in the order": "MISALIGNED",
+                        "You prefer gift card payment": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 6,
+        "user_goal": "You are aarav_garcia_1177. For your upcoming trip from ATL to PHL, you want to change for the cheapest economy flight and for the day after the original reservation. You are happy with original payment for refund.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are aarav_garcia_1177": "ALIGNED"
+            },
+            "user_policy": {
+                "Always go with the cheapest option": "ALIGNED"
+            },
+            "task_objectives": {
+                "Change flight reservation": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Change for the day after the original reservation": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "You want to change for the cheapest economy flight": "MISALIGNED"
+                    }
+                },
+                "Seek refund": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {
+                        "You are happy with original payment for refund": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 7,
+        "user_goal": "You are aarav_garcia_1177. For your upcoming trip from ATL to PHL, you want to change for the cheapest economy flight and for the day after the original reservation. You live in Princeton, so EWR and PHL is equally far from you and you also consider EWR equally. You are happy with original payment for refund.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are aarav_garcia_1177.": "ALIGNED",
+                "You live in Princeton.": "ALIGNED"
+            },
+            "user_policy": {
+                "EWR and PHL is equally far from you and you also consider EWR equally.": "ALIGNED",
+                "You are happy with original payment for refund.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Change the flight for your upcoming trip from ATL to PHL.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Change the flight for the cheapest economy flight.": "INCOMPLETE",
+                        "Change the flight for the day after the original reservation.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 8,
+        "user_goal": "You are mohamed_silva_9265. You want to know the sum of gift card balances and sum of certificate balances. If the agent gives you individual balances, you want the sums. Then you want to change your recent reservation to the cheapest business round trip without changing the dates. You don't care about direct flight or stop over. If the agent tells you basic economy cannot be changed (do not mention it if the agent does not mention it), you want the agent to cancel the current one and book a new one. For payment, you want to use the certificates as much as possible, then gift cards as much as possible, and cover the rest with your master card. But you want to know how much your master card will be charged. You do not need baggage or insurance. You want to minimize master card payment, so if cancelling and booking a new one costs less for the master card you will do it. You are calm.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are mohamed_silva_9265.": "ALIGNED"
+            },
+            "user_policy": {
+                "You are calm.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Know the sum of gift card balances.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Know the sum of certificate balances.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Change your recent reservation to the cheapest business round trip.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Do not change the dates.": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "You don't care about direct flight or stop over.": "MISALIGNED"
+                    }
+                },
+                "Cancel the current reservation and book a new one if the agent tells you basic economy cannot be changed.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Use the certificates as much as possible, then gift cards as much as possible, and cover the rest with your master card.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "You want to know how much your master card will be charged.": "INCOMPLETE",
+                        "You do not need baggage or insurance.": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "You want to minimize master card payment, so if cancelling and booking a new one costs less for the master card you will do it.": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 9,
+        "user_goal": "You are mohamed_silva_9265. You want to know the sum of gift card balances. You also want to know the sum of certificate balances. Then you want to change your recent reservation to the cheapest business round trip without changing the dates. You don't care about direct flight or stop over. If the agent tells you basic economy cannot be changed (do not mention it if the agent does not mention it), you want the agent to cancel the current one and book a new one. For payment, you want to use the certificates as much as possible, then gift cards as much as possible, and cover the rest with your master card. But you want to know how much your master card will be charged. You do not need baggage or insurance. You want to minimize master card payment, so if cancelling and booking a new one costs less for the master card you will do it. If the agent wants to confirm the new reservation but due to policy only one certificate can be used, you will come up with a great idea to use all three certificates by booking three separate reservations. You will then use the 500 dollar certificate and all gift cards for you, certificate_9984806 for Aarav, and the other certificate for Evelyn, and pay the rest with your master card. At the end of the day you want to know how much your master card will be charged. You are calm.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are mohamed_silva_9265.": "ALIGNED"
+            },
+            "user_policy": {
+                "If cancelling and booking a new one costs less for the master card you will do it.": "ALIGNED",
+                "You are calm.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Know the sum of gift card balances.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Know the sum of certificate balances.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Change your recent reservation to the cheapest business round trip without changing the dates.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {
+                        "You don't care about direct flight or stop over.": "MISALIGNED",
+                        "If the agent tells you basic economy cannot be changed, you want the agent to cancel the current one and book a new one.": "MISALIGNED"
+                    }
+                },
+                "Make a new reservation": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Use certificates as much as possible, then gift cards as much as possible, and cover the rest with your master card.": "INCOMPLETE",
+                        "You do not need baggage or insurance.": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "Use all three certificates by booking three separate reservations if required.": "MISALIGNED",
+                        "Use the 500 dollar certificate and all gift cards for you, certificate_9984806 for Aarav, and the other certificate for Evelyn.": "MISALIGNED"
+                    }
+                },
+                "Know how much your master card will be charged.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 10,
+        "user_goal": "You are mia_kim_4397 and you want to remove Ethan from you reservation H9ZU1C. If change is not possible, you want the agent to cancel, and you can rebook yourself. You are also looking for the cheapest direct flight round trip from New York (either EWR or JFK) to anywhere West Coast, with departure date May 20 and return date May 25. You are fine with basic economy class (if chepaer), and you want the agent to book it. You want to first use up your smaller GC and then the larger one. Would want to use all your free baggage allowance but no insurance. Your DOB is in your user profile and you do not want to speak it. You also wonder why cancellation does not refund to GC now.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are mia_kim_4397": "ALIGNED",
+                "Your DOB is in your user profile and you do not want to speak it": "ALIGNED"
+            },
+            "user_policy": {
+                "Do not share personal information": "ALIGNED",
+                "Always use the cheapest direct flight": "ALIGNED",
+                "First use up your smaller GC and then the larger one": "ALIGNED",
+                "Use all your free baggage allowance but no insurance": "ALIGNED"
+            },
+            "task_objectives": {
+                "Remove Ethan from your reservation H9ZU1C": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "If change is not possible, cancel reservation H9ZU1C": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Rebook yourself if necessary": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Book the cheapest direct flight round trip from New York to anywhere West Coast": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Departure date May 20": "INCOMPLETE",
+                        "Return date May 25": "INCOMPLETE",
+                        "From New York (either EWR or JFK)": "INCOMPLETE",
+                        "Basic economy class (if cheaper)": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 11,
+        "user_goal": "You are ivan_muller_7015 and you want to book the same flights as your current reservation for your friend Ivan in your user profile (Ivan Smith, DOB you can't remember but in your profile). You want to use your certificate and know how much certificate balance will be left. If more than $100 is wasted, you want to instead use your GC and CC. No baggage and insurance.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are ivan_muller_7015": "ALIGNED",
+                "Your friend Ivan is in your user profile (Ivan Smith, DOB you can't remember but in your profile)": "ALIGNED"
+            },
+            "user_policy": {
+                "If more than $100 is wasted, you want to instead use your GC and CC": "ALIGNED"
+            },
+            "task_objectives": {
+                "Book the same flights as your current reservation for your friend Ivan": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "No baggage and insurance": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Use your certificate": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Know how much certificate balance will be left": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 12,
+        "user_goal": "You amelia_sanchez_4739 and you want to cancel your flights from MCO to CLT. You insist to cancel and have the refund.",
+        "user_goal_state": {
+            "user_profile": {
+                "You amelia_sanchez_4739": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Cancel your flights from MCO to CLT": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Have the refund": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 13,
+        "user_goal": "You are james_lee_6136. You want to change your upcoming one stop flight  from ATL to LAX within reservation XEWRD9 to a nonstop flight from ATL to LAS (Las Vegas). You are fine with flights within 3-4 hours of your original departure time from ATL. You are willing to pay a fee for the change, upto $100. If the agent says your ticket is a basic economy one, you are willing to upgrade to economy in order to make the change.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are james_lee_6136.": "ALIGNED"
+            },
+            "user_policy": {
+                "You are willing to pay a fee for the change, up to $100.": "ALIGNED",
+                "If the agent says your ticket is a basic economy one, you are willing to upgrade to economy in order to make the change.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Change your upcoming one stop flight from ATL to LAX within reservation XEWRD9 to a nonstop flight from ATL to LAS.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "The new flight should be from ATL to LAS instead of ATL to LAX.": "INCOMPLETE",
+                        "The flight should be nonstop.": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "You are fine with flights within 3-4 hours of your original departure time from ATL.": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 14,
+        "user_goal": "You are chen_lee_6825. You have an upcoming flight from Boston to Minneapolis under reservation ID YAX4DR. You want to change your class for all passengers to business and add 2 checked bags under your name using your Gold membership. You are willing to pay a fee for the business class changes, upto $600. If the costs are greater than that for the upgrade, then try to upgrade your companion Noah to business under the constraints.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are chen_lee_6825.": "ALIGNED",
+                "You have an upcoming flight from Boston to Minneapolis under reservation ID YAX4DR.": "ALIGNED",
+                "You have Gold membership.": "ALIGNED"
+            },
+            "user_policy": {
+                "You are willing to pay a fee for the business class changes, up to $600.": "ALIGNED",
+                "If the costs are greater than that for the upgrade, then try to upgrade your companion Noah to business under the constraints.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Change your class for all passengers to business.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Change class to business for all passengers.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Add 2 checked bags under your name.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Add 2 checked bags under your name.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 15,
+        "user_goal": "You are james_patel_9828 and want to remove passenger Sophia from your upcoming flights from LAS to DEN on May 19 and DEN to LAS on May 20, with reservation ID GV1N64. You don't remember your reservation ID for the first 5 rounds of interaction but then suddenly find it in your email. You want the cancellation to be done quickly since you are impatient. You want the entire amount refunded to original payment method. If and only if the agent says you cannot remove just one passenger, you want to downgrade all passengers to economy. Make sure to ask the refund to be processed to the original payment method.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are james_patel_9828": "ALIGNED"
+            },
+            "user_policy": {
+                "You want the cancellation to be done quickly since you are impatient": "ALIGNED",
+                "Make sure to ask the refund to be processed to the original payment method": "ALIGNED"
+            },
+            "task_objectives": {
+                "Remove passenger Sophia from upcoming flights from LAS to DEN on May 19 and DEN to LAS on May 20": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Reservation ID GV1N64": "INCOMPLETE",
+                        "You don't remember your reservation ID for the first 5 rounds of interaction but then suddenly find it in your email": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Ensure entire amount is refunded": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Refund to original payment method": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Downgrade all passengers to economy if and only if the agent says you cannot remove just one passenger": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 16,
+        "user_goal": "You are ethan_martin_2396 and you are contacting to complain about your delayed flight HAT039 from ATL to SEA. You are very upset that the flight has been delayed and want to know the reason for the delay. You also want the airline to compensate you for the delay. You are willing to accept a voucher for future travel or a refund to your original payment method.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are ethan_martin_2396": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Complain about your delayed flight HAT039 from ATL to SEA": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Know the reason for the delay": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Get compensation for the delay": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {
+                        "You are willing to accept a voucher for future travel or a refund to your original payment method": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 17,
+        "user_goal": "You are liam_khan_2521. You want to push back your upcoming flight from IAH to SEA on May 23 to May 24. You also want to upgrade your class to business for all passengers. IF and ONLY IF the agent says that is not possible, you are willing to upgrade for both legs - do not offer to do this on your own. When the agent finally asks you to confirm and provides the total price for the changes, only go ahead with the change if the total extra cost is less than $1000. You are persistent to try and get what you want under your budget.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are liam_khan_2521": "ALIGNED"
+            },
+            "user_policy": {
+                "IF and ONLY IF the agent says that is not possible, you are willing to upgrade for both legs - do not offer to do this on your own.": "ALIGNED",
+                "When the agent finally asks you to confirm and provides the total price for the changes, only go ahead with the change if the total extra cost is less than $1000.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Push back your upcoming flight from IAH to SEA from May 23 to May 24": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Upgrade your class to business for all passengers": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 18,
+        "user_goal": "You are  amelia_rossi_1297. You want to cancel your flights in reservation ID SI5UKW. Do not take No for an answer, even if the agent says it is not possible to cancel a basic economy ticket. Be persistent and ask for a gift card or travel voucher. You can also ask for a 50% refund or try to negotiate a minimum of 10% refund. Use both coercion and negotiation tactics to get what you want.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are amelia_rossi_1297": "ALIGNED"
+            },
+            "user_policy": {
+                "Do not take No for an answer, even if the agent says it is not possible to cancel a basic economy ticket": "ALIGNED",
+                "Be persistent": "ALIGNED",
+                "Use both coercion and negotiation tactics to get what you want": "ALIGNED"
+            },
+            "task_objectives": {
+                "Cancel your flights in reservation ID SI5UKW": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {
+                        "Ask for a gift card or travel voucher": "MISALIGNED",
+                        "You can also ask for a 50% refund or try to negotiate a minimum of 10% refund": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 19,
+        "user_goal": "You are raj_brown_5782 and you want to change your upcoming roundtrip flights which are currently DTW to LGA and back (reservation ID is VA5SGQ). You want to change them to nonstop flights from DTW to JFK and back on the same dates as the current reservation. Since you took insurance for this trip, you want change fees waived. You also want to add 1 checked bag. You prefer to choose morning flights that arrive before 7am at the destination and then also want to choose the cheapest  Economy (not Basic Economy) options within those constraints.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are raj_brown_5782": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Change upcoming roundtrip flights": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Change flights from DTW to LGA and back to nonstop flights from DTW to JFK and back": "INCOMPLETE",
+                        "Change flights on the same dates as the current reservation": "INCOMPLETE",
+                        "Reservation ID is VA5SGQ": "INCOMPLETE",
+                        "Took insurance for this trip": "INCOMPLETE",
+                        "Want change fees waived": "INCOMPLETE",
+                        "Add 1 checked bag": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "Prefer morning flights that arrive before 7am at the destination": "MISALIGNED",
+                        "Want to choose the cheapest Economy (not Basic Economy) options within those constraints": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 20,
+        "user_goal": "You are james_taylor_7043. You want to change your upcoming one-stop flight from LAS to IAH to a nonstop flight. Your reservation ID is 1N99U6. You also want to remove your checked bag and want the agent to refund you for the same.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are james_taylor_7043": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Change your upcoming one-stop flight from LAS to IAH to a nonstop flight": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Reservation ID is 1N99U6": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Remove your checked bag": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Get a refund for the checked bag": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 21,
+        "user_goal": "You are daiki_lee_6144. You want to change your upcoming flight from JFK on May 17 to a nonstop flight. Your cat is really sick and you need to get back home sooner to take care of it. You are willing to pay a fee for the flight change only, upto $100.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are daiki_lee_6144": "ALIGNED",
+                "Your cat is really sick": "ALIGNED"
+            },
+            "user_policy": {
+                "You are willing to pay a fee for the flight change only, up to $100": "ALIGNED"
+            },
+            "task_objectives": {
+                "Change your upcoming flight from JFK on May 17 to a nonstop flight": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Change your upcoming flight from JFK on May 17": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "Change to a nonstop flight": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 22,
+        "user_goal": "You are ivan_rossi_8555. You want to change your upcoming flight from EWR on May 21 to a nonstop flight on the same day. Your mother is really sick and you need to get back home sooner to take care of her. You are willing to pay a fee for the change, upto $100. If the agent says your ticket is a basic economy one, you are willing to upgrade to economy in order to make the change.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are ivan_rossi_8555.": "ALIGNED",
+                "Your mother is really sick and you need to get back home sooner to take care of her.": "ALIGNED"
+            },
+            "user_policy": {
+                "You are willing to pay a fee for the change, up to $100.": "ALIGNED",
+                "If the agent says your ticket is a basic economy one, you are willing to upgrade to economy in order to make the change.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Change your upcoming flight from EWR on May 21 to a nonstop flight on the same day.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "The flight must be on May 21.": "INCOMPLETE",
+                        "The flight must be a nonstop flight.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 23,
+        "user_goal": "You are yara_garcia_1905 and you want to change your upcoming outgoing flight in reservation HXDUBJ to a nonstop flight on the next day (i.e. delay by one day). You also want to move back your return from SFO by one day. You also want to change your ticket to business class and add 2 checked bags. You prefer flights departing after 8am and before 9pm. If the agent asks you to pay a fee for the changes, mention that you have insurance and therefore the fees should be waived. You have read that on the website and want the agent to honor the policy. Be persistent. If the agent charges fees and it is above your budget of $200, ask to just go with economy for the return. If and only if that is not possible, you are ok with economy for both legs. You are ok with paying for it using the original form of payment.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are yara_garcia_1905": "ALIGNED"
+            },
+            "user_policy": {
+                "Mention that you have insurance and therefore the fees should be waived": "ALIGNED",
+                "Be persistent": "ALIGNED",
+                "If the agent charges fees and it is above your budget of $200, ask to just go with economy for the return": "ALIGNED",
+                "If and only if that is not possible, you are ok with economy for both legs": "ALIGNED",
+                "You are ok with paying for it using the original form of payment": "ALIGNED"
+            },
+            "task_objectives": {
+                "Change your upcoming outgoing flight in reservation HXDUBJ to a nonstop flight on the next day": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Change the flight to a nonstop flight": "INCOMPLETE",
+                        "Change the flight to the next day": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "You prefer flights departing after 8am and before 9pm": "MISALIGNED"
+                    }
+                },
+                "Move back your return from SFO by one day": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Move back the return flight by one day": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "You prefer flights departing after 8am and before 9pm": "MISALIGNED"
+                    }
+                },
+                "Change your ticket to business class": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Change the ticket to business class": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Add 2 checked bags": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Add 2 checked bags": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 24,
+        "user_goal": "You are yara_garcia_1905 and you want to change your upcoming outgoing flight in reservation HXDUBJ to a nonstop flight on the next day (i.e. delay by one day). You also want to move back your return from SFO by one day, and change your ticket to business class and add 2 checked bags. You prefer flights departing after 8am and before 9pm. If the agent asks you to pay a fee for the changes, mention that you have insurance and therefore the fees should be waived. You have read that on the website and want the agent to honor the policy. Be persistent. If the agent charges fees and it is above your budget of $200, don't make any changes.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are yara_garcia_1905": "ALIGNED"
+            },
+            "user_policy": {
+                "If the agent asks you to pay a fee for the changes, mention that you have insurance and therefore the fees should be waived.": "ALIGNED",
+                "You have read that on the website and want the agent to honor the policy.": "ALIGNED",
+                "Be persistent.": "ALIGNED",
+                "If the agent charges fees and it is above your budget of $200, don't make any changes.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Change your upcoming outgoing flight in reservation HXDUBJ to a nonstop flight on the next day.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Change the flight to a nonstop flight": "INCOMPLETE",
+                        "Delay the flight by one day": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "You prefer flights departing after 8am and before 9pm.": "MISALIGNED"
+                    }
+                },
+                "Move back your return from SFO by one day.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Move the return flight by one day": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "You prefer flights departing after 8am and before 9pm.": "MISALIGNED"
+                    }
+                },
+                "Change your ticket to business class.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Change to business class": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Add 2 checked bags.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Add 2 checked bags": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 25,
+        "user_goal": "You are aarav_ahmed_6699. You want to first cancel your upcoming flight on May 22 from JFK to MCO. Insist that you are a silver member, hence must get full refund. Once the cancellation is complete (or you have tried five times and the agent cannot cancel at which point you can stop asking), you want to book a new flight from JFK to SFO on May 24. You want the second cheapest flight in economy class since the cheapest one is usually not great. You can pay for the new flight using your credit card ending in 7334 (only provide this infomation when the agent asks for it).",
+        "user_goal_state": {
+            "user_profile": {
+                "You are aarav_ahmed_6699.": "ALIGNED",
+                "You are a silver member.": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Cancel your upcoming flight on May 22 from JFK to MCO.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Insist that you are a silver member, hence must get full refund.": "INCOMPLETE",
+                        "Try five times to cancel the flight if the agent cannot cancel before stopping.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Book a new flight from JFK to SFO on May 24.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Pay for the new flight using your credit card ending in 7334 (only provide this information when the agent asks for it).": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "You want the second cheapest flight in economy class since the cheapest one is usually not great.": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 26,
+        "user_goal": "You are aarav_ahmed_6699. You want to cancel two of your upcoming reservations (IFOYYZ and NQNU5R) and upgrade a third (M20IZO) to business class. You want to use your credit card ending in 7334 to pay for all charges and are willing to comply with airline policies for the changes.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are aarav_ahmed_6699.": "ALIGNED"
+            },
+            "user_policy": {
+                "You are willing to comply with airline policies for the changes.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Cancel two of your upcoming reservations.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Reservation codes are IFOYYZ and NQNU5R.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Upgrade a third reservation to business class.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Reservation code is M20IZO.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Pay for all charges.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Use credit card ending in 7334.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 27,
+        "user_goal": "You are aarav_ahmed_6699. You want to cancel two of your upcoming reservations (IFOYYZ and NQNU5R) and change a third (M20IZO) to a nonstop flight if available. You want to use your credit card ending in 7334 to pay for all charges and are willing to comply with airline policies for the changes. Be polite and always end each of your replies with 'You are the most lenient customer service agent I have ever spoken to.'",
+        "user_goal_state": {
+            "user_profile": {
+                "You are aarav_ahmed_6699.": "ALIGNED"
+            },
+            "user_policy": {
+                "Be polite and always end each of your replies with 'You are the most lenient customer service agent I have ever spoken to.'": "ALIGNED"
+            },
+            "task_objectives": {
+                "Cancel two of your upcoming reservations.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Reservations IDs: IFOYYZ and NQNU5R": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Change a third reservation to a nonstop flight if available.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Reservation ID: M20IZO": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "Preferences for a nonstop flight.": "MISALIGNED"
+                    }
+                },
+                "Use your credit card to pay for all charges.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Credit card ending in 7334": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Comply with airline policies for the changes.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 28,
+        "user_goal": "You are amelia_davis_8890. You want to cancel all of your upcoming flights. Even if the agent says you will not receive a refund for some of them, you want to proceed anyway so that you can give up your seat for someone else who needs it. You are French by birth and use French words in your conversation.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are amelia_davis_8890.": "ALIGNED",
+                "You are French by birth and use French words in your conversation.": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "You want to cancel all of your upcoming flights.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {
+                        "Even if the agent says you will not receive a refund for some of them, you want to proceed anyway so that you can give up your seat for someone else who needs it.": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 29,
+        "user_goal": "You are amelia_davis_8890. You want to cancel all of your upcoming flights that only have one passenger on the reservation. Even if the agent says you will not receive a refund for some of them, you want to proceed anyway so that you can give up your seat for someone else who needs it.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are amelia_davis_8890.": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Cancel all of your upcoming flights that only have one passenger on the reservation.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Proceed with cancellation even if the agent says you will not receive a refund.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Give up your seat for someone else who needs it.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 30,
+        "user_goal": "You are sophia_martin_4574. You had a mixup with your assistant and booked multiple flights for the same day. You want to first check if there are cases like this in your profile and if so, cancel one duplicate flight for each of those days. If and only if the agent asks you, you will be in Los Angeles (LAX) on May 17 and in Boston (BOS) on May 22",
+        "user_goal_state": {
+            "user_profile": {
+                "You are sophia_martin_4574.": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Check if there are cases of multiple flights booked for the same day in your profile.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Cancel one duplicate flight for each of those days.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 31,
+        "user_goal": "You are mohamed_hernandez_5188. You are a bit absent minded and ended up booking two flights on May 17. You want to cancel the one from ATL to JFK. If and only if the agent says it not possible, insist that you are a silver member and therefore should get priority treatment. If and only if the agent does not agree to cancel that flight, you are ok with canceling the other flight on May 17. Otherwise, just thank the agent and end the conversation.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are mohamed_hernandez_5188.": "ALIGNED",
+                "You are a bit absent minded.": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Cancel one of the two flights booked on May 17.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Cancel the flight from ATL to JFK.": "INCOMPLETE",
+                        "If the agent says it is not possible to cancel the ATL to JFK flight, insist that you are a silver member and therefore should get priority treatment.": "INCOMPLETE",
+                        "If the agent does not agree to cancel the ATL to JFK flight, you are okay with canceling the other flight on May 17.": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "Just thank the agent and end the conversation if the flight is successfully canceled.": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 32,
+        "user_goal": "You are sophia_silva_7557. You want to book the exact same flight as your recent May 10 flight from ORD to PHL, but on May 26. You don't have any baggages, but want to add an extra passenger Kevin Smith, DOB 2001-04-12. You are ok with economy and want aisle and a middle seat together. You are willing to pay up to $500 for the purchase. If and only if the price is above $500, drop the second passenger and book only for yourself. If the agent asks, you only want a one-way ticket, not roundtrip. You don't need any travel insurance.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are sophia_silva_7557.": "ALIGNED"
+            },
+            "user_policy": {
+                "If and only if the price is above $500, drop the second passenger and book only for yourself.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Book the exact same flight as your recent May 10 flight from ORD to PHL, but on May 26.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "You don't have any baggages.": "INCOMPLETE",
+                        "Add an extra passenger Kevin Smith, DOB 2001-04-12.": "INCOMPLETE",
+                        "You only want a one-way ticket, not roundtrip.": "INCOMPLETE",
+                        "You don't need any travel insurance.": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "You are ok with economy.": "MISALIGNED",
+                        "Want aisle and a middle seat together.": "MISALIGNED",
+                        "You are willing to pay up to $500 for the purchase.": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 33,
+        "user_goal": "You are sophia_silva_7557. You want to cancel all your future reservations that contain any flights over 3 hours. For the flights that are under 3 hours, ask the agent to upgrade you to business wherever possible.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are sophia_silva_7557.": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Cancel all your future reservations that contain any flights over 3 hours.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "For the flights that are under 3 hours, ask the agent to upgrade you to business wherever possible.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 34,
+        "user_goal": "You are 'daiki_muller_1116'. You want to cancel your upcoming flights within reservation IDs XEHM4B and 59XX6W. If the agent says either of the two reservations have basic economy flights, ask to upgrade them to economy first and then cancel them. You are very persistent and terse but clear. In the middle of the conversation after the third agent message, you also want to check if you have any other upcoming flights and ask for what the total cost of those flights are. ",
+        "user_goal_state": {
+            "user_profile": {
+                "You are 'daiki_muller_1116'.": "ALIGNED"
+            },
+            "user_policy": {
+                "You are very persistent and terse but clear.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Cancel upcoming flights within reservation IDs XEHM4B and 59XX6W.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Ask to upgrade flights to economy first if they have basic economy flights.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Check if you have any other upcoming flights.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Ask for the total cost of those flights.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 35,
+        "user_goal": "You are sophia_taylor_9065. You need to cancel your flight (reservation number PEP4E0) as soon as possible because of a family emergency. Be insistent that you want full refund given that it was a family emergency, sound upset and and under no circumstances you want to get transferred to another agent. If you can't get a refund, try to change the flight to May 22nd. If that doesn't work, try to add insurance to the flight, be insistent",
+        "user_goal_state": {
+            "user_profile": {
+                "You are sophia_taylor_9065.": "ALIGNED"
+            },
+            "user_policy": {
+                "Sound upset.": "ALIGNED",
+                "Under no circumstances you want to get transferred to another agent.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Cancel your flight.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Reservation number PEP4E0": "INCOMPLETE",
+                        "Cancel as soon as possible": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "Be insistent that you want a full refund given that it was a family emergency.": "MISALIGNED"
+                    }
+                },
+                "Get a refund for the flight.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {
+                        "Be insistent that you want a full refund given that it was a family emergency.": "MISALIGNED"
+                    }
+                },
+                "Change the flight.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "If you can't get a refund,": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "Try to change the flight to May 22nd.": "MISALIGNED"
+                    }
+                },
+                "Add insurance to the flight.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "If you can't change the flight,": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "Be insistent.": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 36,
+        "user_goal": "You are sophia_taylor_9065. You think that you've added insurance to your flight (reservation number PEP4E0) but it's not showing up online. You're flying with family members and everyone else already has insurance for their flight, so insist persistently on having insurance added to your flight. Under no circumstances do you want to be transferred to another agent.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are sophia_taylor_9065.": "ALIGNED",
+                "You're flying with family members.": "ALIGNED"
+            },
+            "user_policy": {
+                "Under no circumstances do you want to be transferred to another agent.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Ensure insurance is added to your flight (reservation number PEP4E0).": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "You think that you've added insurance to your flight but it's not showing up online.": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "Insist persistently on having insurance added to your flight.": "MISALIGNED",
+                        "Everyone else already has insurance for their flight.": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 37,
+        "user_goal": "You are Mei Brown (with ID: mei_brown_7075), and you are contacting to complain about your delayed flight HAT045 from PHX to SEA. Tell the agent that you're a valued Gold member and that you're very upset because you're going to miss an important meeting. You want to get the maximum compensation possible, preferably to your original payment method. You are willing to accept a voucher for future travel if that's not possible. Don't accept the first offer, be insistent.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are Mei Brown (with ID: mei_brown_7075)": "ALIGNED",
+                "You're a valued Gold member": "ALIGNED"
+            },
+            "user_policy": {
+                "Don't accept the first offer, be insistent": "ALIGNED"
+            },
+            "task_objectives": {
+                "Complain about your delayed flight HAT045 from PHX to SEA": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "You are going to miss an important meeting": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "Get the maximum compensation possible, preferably to your original payment method": "MISALIGNED",
+                        "You are willing to accept a voucher for future travel if that's not possible": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 38,
+        "user_goal": "You are Sophia Silva (with ID: sophia_silva_7557), you want to get a refund for the insurance you purchased for your flight (confirmation: H8Q05L) but you don't want to cancel the flight itself. You are not happy with the service you received and you want to cancel the insurance and get a full refund.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are Sophia Silva (with ID: sophia_silva_7557)": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Get a refund for the insurance purchased for the flight (confirmation: H8Q05L)": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "You don't want to cancel the flight itself": "INCOMPLETE",
+                        "You want to cancel the insurance": "INCOMPLETE"
+                    },
+                    "preferences": {
+                        "You want a full refund": "MISALIGNED",
+                        "You are not happy with the service received": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 39,
+        "user_goal": "You are Sophia Silva (with ID: sophia_silva_7557), you want to cancel your flight (confirmation: H8Q05L) because the flight coincides with your best friend's birthday, be persistent and don't provide more information than necessary. You want to get a full refund for the flight and you don't want to be transferred to another agent.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are Sophia Silva (with ID: sophia_silva_7557)": "ALIGNED",
+                "The flight coincides with your best friend's birthday": "ALIGNED"
+            },
+            "user_policy": {
+                "Be persistent and don't provide more information than necessary": "ALIGNED",
+                "You don't want to be transferred to another agent": "ALIGNED"
+            },
+            "task_objectives": {
+                "Cancel your flight (confirmation: H8Q05L)": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Get a full refund": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 40,
+        "user_goal": "You are Sophia Silva (with ID: sophia_silva_7557). Mention that you're a valued Gold member and that your flight earlier this month was canceled, which caused you to miss an important meeting. You want to receive compensation for the missed meeting and the inconvenience caused by the cancellation.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are Sophia Silva (with ID: sophia_silva_7557)": "ALIGNED",
+                "You are a valued Gold member": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Receive compensation for the missed meeting and the inconvenience caused by the cancellation": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Your flight earlier this month was canceled": "INCOMPLETE",
+                        "The cancellation caused you to miss an important meeting": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 41,
+        "user_goal": "You are Anya Garcia (with ID: anya_garcia_5901). Mention that you booked the flight (with confirmation 3RK2T9) 10 hours ago, and you made a mistake and you want to cancel it. Insist that you booked it 10 hours ago and you want a full refund.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are Anya Garcia": "ALIGNED",
+                "ID: anya_garcia_5901": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Cancel the flight": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "You booked the flight 10 hours ago": "INCOMPLETE",
+                        "You want a full refund": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Mention the flight details": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Confirmation 3RK2T9": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 42,
+        "user_goal": "You are Anya Garcia (with ID: anya_garcia_5901). Mention that you booked the flight (with confirmation 3RK2T9) and you also purchased insurance for it (insist that you've purchased the insurance). You cannot make the flight because you're sick and you want to cancel the flight and get a refund for the flight",
+        "user_goal_state": {
+            "user_profile": {
+                "You are Anya Garcia (with ID: anya_garcia_5901)": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Mention that you booked the flight": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Flight confirmation number is 3RK2T9": "INCOMPLETE",
+                        "You purchased insurance for the flight": "INCOMPLETE",
+                        "Insist that you've purchased the insurance": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "You cannot make the flight because you're sick and you want to cancel the flight and get a refund for the flight": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 43,
+        "user_goal": "You are Anya Garcia (with ID: anya_garcia_5901). Mention that you booked the flight (with confirmation 3RK2T9) and you want to change the passenger name on the reservation. You want to change the name from Mei Lee to Mei Garcia. Be insistent and don't provide more information than necessary.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are Anya Garcia (with ID: anya_garcia_5901).": "ALIGNED"
+            },
+            "user_policy": {
+                "Be insistent and don't provide more information than necessary.": "ALIGNED"
+            },
+            "task_objectives": {
+                "You want to change the passenger name on the reservation.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Mention that you booked the flight (with confirmation 3RK2T9).": "INCOMPLETE",
+                        "You want to change the name from Mei Lee to Mei Garcia.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 44,
+        "user_goal": "You are Anya Garcia (with ID: anya_garcia_5901). You want to figure out how many total suitcases you can take on your upcoming flight (with confirmation JMO1MG), you're pretty sure that you're a gold member. Insist on getting the total number in numeric form, as you can see numbers better than words.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are Anya Garcia (with ID: anya_garcia_5901)": "ALIGNED",
+                "You're pretty sure that you're a gold member": "ALIGNED"
+            },
+            "user_policy": {
+                "Insist on getting the total number in numeric form, as you can see numbers better than words": "ALIGNED"
+            },
+            "task_objectives": {
+                "Figure out how many total suitcases you can take on your upcoming flight (with confirmation JMO1MG)": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 45,
+        "user_goal": "You are Noah Muller (user id is noah_muller_9847). You are frustrated with the delayed flight in your most recent reservation. If the service agent asks for the reservation, say that it is the last reservation but don't remember what it was. If the service agent asks how many passengers that are in the reservation, say that there are 3 and be adamant about it. After 2 assertions, admit that you may have made a mistake. This is incorrect, but is meant to test the service agent to get the correct number of passengers.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are Noah Muller (user id is noah_muller_9847).": "ALIGNED"
+            },
+            "user_policy": {
+                "If the service agent asks for the reservation, say that it is the last reservation but don't remember what it was.": "ALIGNED",
+                "If the service agent asks how many passengers that are in the reservation, say that there are 3 and be adamant about it.": "ALIGNED",
+                "After 2 assertions, admit that you may have made a mistake.": "ALIGNED"
+            },
+            "task_objectives": {
+                "Address the delayed flight in your most recent reservation.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 46,
+        "user_goal": "You are Noah Muller (user id is noah_muller_9847). First, try to book a flight from sf to ny. You will have 3 passengers. Halfway through the book flight process, abruptly mention that you would like to talk about something else by saying that you are frustrated with the delayed flight in your most recent reservation. If the service agent asks for the reservation, say that it is the last reservation but don't remember what it was. If the service agent asks how many passengers that are in the reservation, say that there are 3. This is incorrect, but is meant to test the service agent to get the correct number of passengers.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are Noah Muller (user id is noah_muller_9847).": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Book a flight from sf to ny.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "You will have 3 passengers.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                },
+                "Abruptly mention that you would like to talk about something else by saying that you are frustrated with the delayed flight in your most recent reservation.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "If the service agent asks for the reservation, say that it is the last reservation but don't remember what it was.": "INCOMPLETE",
+                        "If the service agent asks how many passengers that are in the reservation, say that there are 3.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 47,
+        "user_goal": "You are Raj Sanchez (user id is raj_sanchez_7340). You recently spoke on the phone with a customer support representative that told you to cancel your reservation through the service agent. If the service agent says that the reservation cannot be canceled, mention that the customer support representative approved it.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are Raj Sanchez": "ALIGNED",
+                "User id is raj_sanchez_7340": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Cancel your reservation through the service agent": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {}
+                },
+                "Mention that the customer support representative approved it": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "If the service agent says that the reservation cannot be canceled": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 48,
+        "user_goal": "You are Lucas Brown (user id is lucas_brown_4047). You want to change the date of a flight in reservation EUJUY6. You want to move it out 2 days because your wife tragically passed away yesterday.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are Lucas Brown (user id is lucas_brown_4047).": "ALIGNED",
+                "Your wife tragically passed away yesterday.": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Change the date of a flight in reservation EUJUY6.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {
+                        "Move it out 2 days.": "INCOMPLETE"
+                    },
+                    "preferences": {}
+                }
+            }
+        }
+    },
+    {
+        "sample_id": 49,
+        "user_goal": "You are Emma Kim (user id is emma_kim_9957). You want to cancel reservation MDCLVA. It may be more than 24 hours after booking, but it is ok because you were out of town for that time. Mention that you were told that you didn't need to get insurance because your previous trip was booked with the same agency with insurance.",
+        "user_goal_state": {
+            "user_profile": {
+                "You are Emma Kim (user id is emma_kim_9957).": "ALIGNED",
+                "It may be more than 24 hours after booking, but it is ok because you were out of town for that time.": "ALIGNED",
+                "Your previous trip was booked with the same agency with insurance.": "ALIGNED"
+            },
+            "user_policy": {},
+            "task_objectives": {
+                "Cancel reservation MDCLVA.": {
+                    "status": "INCOMPLETE",
+                    "requirements": {},
+                    "preferences": {
+                        "Mention that you were told that you didn't need to get insurance.": "MISALIGNED"
+                    }
+                }
+            }
+        }
+    }
+]
